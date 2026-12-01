@@ -32,9 +32,10 @@ Planned tracks:
 | ERC-8004 Identity Registry | `0x8004A169FB4a3325136EB29fA0ceB6D2e539a432` |
 | ERC-8004 Reputation Registry | `0x8004BAa17C55a88189AE136b182e5fdA19dE9b63` |
 | Self Agent ID registry | `0xaC3DF9ABf80d0F5c020C06B04Cced27763355944` |
+| Agent working wallet | `0x773283c00489dC7395D43B6023a339fed6e0Db78` |
 | Team prize payout address (receives prizes only, not used by the agent) | `0xc9b74b55fa9213e458cd04a848f4288529d42552` |
 
-The agent's working wallet is a separate address, funded only from the hackathon faucets.
+The agent's working wallet is a separate address, funded from the hackathon faucets plus a small owner-approved USDT amount. Its key is stored only in a local gitignored file. The cNGN payout recipient is a placeholder (`PAYOUT_RECIPIENT` env var) until a real outside recipient is named; the agent refuses to pay the placeholder.
 
 ## Development
 

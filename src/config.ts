@@ -18,3 +18,19 @@ export const CONTRACTS = {
 export const TEAM_PAYOUT_ADDRESS = '0xc9b74b55fa9213e458cd04a848f4288529d42552';
 
 export const TEXTILE_API = 'https://api.textilecredit.com';
+
+// Agent working wallet (public address only). Key lives in the gitignored .env.agent, never in code.
+// Funded from the hackathon faucets plus up to 2 USDT approved by the team owner.
+export const AGENT_ADDRESS = '0x773283c00489dC7395D43B6023a339fed6e0Db78';
+
+// cNGN payout recipient. PLACEHOLDER until the real outside recipient is named.
+// Set PAYOUT_RECIPIENT in the environment; the agent refuses to pay the placeholder.
+export const PLACEHOLDER_RECIPIENT = '0x0000000000000000000000000000000000000000';
+export const PAYOUT_RECIPIENT = (process.env.PAYOUT_RECIPIENT ?? PLACEHOLDER_RECIPIENT) as `0x${string}`;
+
+export function requireRealRecipient(): `0x${string}` {
+  if (PAYOUT_RECIPIENT.toLowerCase() === PLACEHOLDER_RECIPIENT) {
+    throw new Error('PAYOUT_RECIPIENT is still the placeholder; refusing to send a payout');
+  }
+  return PAYOUT_RECIPIENT;
+}

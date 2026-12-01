@@ -1,0 +1,23 @@
+{
+  "name": "naira-payout-agent",
+  "version": "0.0.1",
+  "private": true,
+  "description": "USDT to cNGN payout agent on Celo via Textile FX (hackathon skeleton)",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "rates": "tsx src/rates.ts"
+  },
+  "dependencies": {
+    "@celo/attribution-tags": "latest",
+    "viem": "^2.45.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

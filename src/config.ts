@@ -1,0 +1,20 @@
+// Celo mainnet constants. Sources: loops.house/agents-open-for-business,
+// docs.celo.org/build-on-celo/build-with-ai/8004, docs.self.xyz/docs/agent-id/overview
+export const CHAIN_ID = 42220;
+
+export const TOKENS = {
+  USDT: '0x48065fbBE25f71C9282ddf5e1cD6D6A887483D5e',
+  cNGN: '0xF6829D7393dAe24509eb1E52eE8e572e2E271a4f',
+} as const;
+
+export const CONTRACTS = {
+  textileLimitOrderReactor: '0xa9AA0a64769cBed4d3B1Ceb4Df01CdE915C235b3',
+  erc8004IdentityRegistry: '0x8004A169FB4a3325136EB29fA0ceB6D2e539a432',
+  erc8004ReputationRegistry: '0x8004BAa17C55a88189AE136b182e5fdA19dE9b63',
+  selfAgentRegistry: '0xaC3DF9ABf80d0F5c020C06B04Cced27763355944',
+} as const;
+
+// Team prize payout address. Receives hackathon prizes only; the agent never signs with it.
+export const TEAM_PAYOUT_ADDRESS = '0xc9b74b55fa9213e458cd04a848f4288529d42552';
+
+export const TEXTILE_API = 'https://api.textilecredit.com';
